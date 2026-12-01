@@ -1,0 +1,9 @@
+{
+  "skills": [
+    {
+      "name": "run-and-test-shelf",
+      "path": ".claude/skills/run-and-test-shelf/SKILL.md",
+      "description": "Start Shelf locally, run npm test, check the UI at desktop and phone width, and confirm the real library was not changed."
+    }
+  ]
+}

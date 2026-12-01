@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(npm run dev)",
+      "Bash(npm run build)",
+      "Bash(npm start)",
+      "Bash(npm test)",
+      "Bash(npx vite build)",
+      "Bash(node --test:*)",
+      "Bash(curl -s http://localhost:3001/*)",
+      "Bash(curl -s http://localhost:5173/*)"
+    ],
+    "deny": [
+      "Read(./.env)"
+    ]
+  }
+}
